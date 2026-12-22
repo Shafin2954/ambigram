@@ -1,5 +1,7 @@
 # Ambigram Generator
 
+**Live:** https://shafin2954.github.io/ambigram/
+
 A glyph-based **ambigram generator** that runs fully in the browser. Type a word
 and get a design that reads the same when rotated 180° — or two words that swap
 into each other (a "spinner"). Export as **SVG** (vector) or **PNG** (raster).
