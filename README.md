@@ -6,6 +6,22 @@ into each other (a "spinner"). Export as **SVG** (vector) or **PNG** (raster).
 
 No backend, no AI, no GPU: generation is deterministic and instant.
 
+![The generator showing the word "swims"](docs/screenshot.png)
+
+## Which words work
+
+The app can only draw letter pairs that someone has designed. The starter set has 11:
+
+- **Letters that turn into themselves:** `o` `s` `x` `z` `l` `i`
+- **Letters that turn into each other:** `n`/`u`, `m`/`w`, `d`/`p`, `b`/`q`, `h`/`y`
+
+Every letter must pair with the one in the mirrored position, so most words don't work yet.
+
+- **One word:** `swims`, `suns`, `sos`, `pod`, `sis`, `mow`, `dollop`
+- **Two words (spinner):** `mom` and `wow`
+
+For any other pair, the app shows a dashed placeholder, and you can [add your own](#adding-glyphs).
+
 ## How it works
 
 A rotational ambigram of `w₁…wₙ` must look identical after a 180° rotation. Rotating
@@ -43,12 +59,11 @@ npm run build    # type-check + production build
 npm run preview  # serve the production build
 ```
 
-Try the words `swims`, `suns`, `sos`, `pod`, `sis` for fully-covered demos.
+Needs Node 22 or newer. Every push to `main` is tested, built and published to GitHub Pages.
 
 ## Adding glyphs
 
-The starter set covers a subset of letters. When a word needs a pair we don't have
-yet, the app shows a dashed placeholder and lists the missing pair. Click it to open
+When a word needs a pair we don't have yet, the app shows a dashed placeholder and lists the missing pair. Click it to open
 the **glyph editor**, draw the pair on the shared grid (with a live 180° rotation
 preview to confirm both readings), and copy the generated snippet into
 `src/glyphs/data/starter.ts`.
