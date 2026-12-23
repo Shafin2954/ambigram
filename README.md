@@ -75,3 +75,7 @@ preview to confirm both readings), and copy the generated snippet into
 v1 supports rotational 180° (symmetric) and two-word spinner ambigrams. Mirror
 symmetry, AI stylisation, and multi-letter ligatures are intentionally out of scope —
 the engine is structured to allow adding them later.
+
+## Licence
+
+[MIT](LICENSE)
